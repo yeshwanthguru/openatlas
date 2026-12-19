@@ -1,0 +1,25 @@
+{
+  "name": "OpenAtlas",
+  "short_name": "OpenAtlas",
+  "description": "Zero-tracking, offline-ready pocket companion with open maps, heritage guides, live weather/satellite overlays, and civic essentials.",
+  "start_url": "/openatlas/",
+  "scope": "/openatlas/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
